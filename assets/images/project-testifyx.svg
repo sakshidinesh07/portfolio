@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="TestifyX MERN online testing platform UI preview">
+  <defs>
+    <linearGradient id="bgT" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f26" />
+      <stop offset="55%" stop-color="#171238" />
+      <stop offset="100%" stop-color="#090c1d" />
+    </linearGradient>
+    <linearGradient id="accT" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="55%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="340" rx="16" fill="url(#bgT)" />
+  <circle cx="515" cy="70" r="140" fill="#6366f1" opacity="0.16" />
+  <circle cx="120" cy="275" r="130" fill="#3b82f6" opacity="0.14" />
+
+  <rect x="44" y="34" width="552" height="272" rx="14" fill="#10132c" stroke="#6366f1" stroke-opacity="0.35" />
+  <rect x="44" y="34" width="552" height="34" rx="14" fill="#161a3b" />
+  <circle cx="68" cy="51" r="4.5" fill="#38bdf8" />
+  <circle cx="84" cy="51" r="4.5" fill="#8b5cf6" />
+  <circle cx="100" cy="51" r="4.5" fill="#6366f1" />
+  <rect x="132" y="45" width="160" height="12" rx="6" fill="#272e5a" />
+
+  <!-- Top Test Header -->
+  <rect x="68" y="84" width="504" height="54" rx="10" fill="#171c40" stroke="#8b5cf6" stroke-opacity="0.28" />
+  <text x="88" y="116" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="700">TESTIFYX ONLINE ASSESSMENT</text>
+  <rect x="456" y="96" width="96" height="30" rx="8" fill="url(#accT)" />
+  <text x="504" y="115" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">MERN STACK</text>
+
+  <!-- Question Options -->
+  <rect x="68" y="152" width="330" height="134" rx="12" fill="#161a3c" stroke="#6366f1" stroke-opacity="0.28" />
+  <rect x="86" y="170" width="220" height="10" rx="5" fill="#e2e8f0" opacity="0.85" />
+  <rect x="86" y="194" width="290" height="22" rx="7" fill="#6366f1" fill-opacity="0.22" stroke="#818cf8" />
+  <rect x="86" y="224" width="290" height="22" rx="7" fill="#1e244d" />
+  <rect x="86" y="254" width="290" height="22" rx="7" fill="#1e244d" />
+
+  <!-- Score Panel -->
+  <rect x="414" y="152" width="158" height="134" rx="12" fill="#161a3c" stroke="#38bdf8" stroke-opacity="0.28" />
+  <circle cx="493" cy="204" r="32" fill="none" stroke="#252c58" stroke-width="6" />
+  <circle cx="493" cy="204" r="32" fill="none" stroke="url(#accT)" stroke-width="6" stroke-dasharray="150 200" stroke-linecap="round" />
+  <path d="M482 204 L490 212 L505 196" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="444" y="252" width="98" height="10" rx="5" fill="#c7d2fe" opacity="0.7" />
+</svg>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Sakshi SD</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #05040b;
+      --paper: rgba(19, 15, 36, 0.84);
+      --border: rgba(192, 132, 252, 0.28);
+      --text: #f6f4ff;
+      --muted: #c4bddf;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(124, 58, 237, 0.28), transparent 60%),
+        radial-gradient(ellipse 65% 45% at 88% 10%, rgba(217, 70, 239, 0.16), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(99, 102, 241, 0.18), transparent 65%),
+        linear-gradient(to right, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+      background-size: auto, auto, auto, 56px 56px, 56px 56px;
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: rgba(124, 58, 237, 0.16);
+      backdrop-filter: blur(12px);
+      color: var(--text);
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      background: rgba(124, 58, 237, 0.3);
+      border-color: rgba(216, 180, 254, 0.55);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+      border-color: transparent;
+      box-shadow: 0 10px 26px rgba(124, 58, 237, 0.35);
+    }
+
+    .resume-sheet {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2.5rem;
+      backdrop-filter: blur(20px);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        0 28px 65px rgba(3, 2, 10, 0.65);
+    }
+
+    .sheet-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.4rem;
+      margin-bottom: 1.6rem;
+      text-align: center;
+    }
+
+    .sheet-header h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2.2rem;
+      letter-spacing: 0.02em;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.45rem 1.25rem;
+      margin-top: 0.7rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact-row a {
+      color: #d8b4fe;
+      text-decoration: none;
+    }
+
+    .resume-section {
+      margin-bottom: 1.55rem;
+    }
+
+    .resume-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .resume-section h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #c084fc;
+      margin-bottom: 0.7rem;
+      border-bottom: 1px solid rgba(168, 85, 247, 0.22);
+      padding-bottom: 0.3rem;
+    }
+
+    .edu-entry {
+      margin-bottom: 0.85rem;
+    }
+
+    .edu-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .skills-table {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .skill-line {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 0.75rem;
+      font-size: 0.94rem;
+    }
+
+    .skill-line strong {
+      color: var(--text);
+    }
+
+    .project-entry {
+      margin-bottom: 0.95rem;
+    }
+
+    .project-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-entry h3 {
+      font-size: 0.98rem;
+      color: var(--text);
+      display: inline;
+    }
+
+    .cert-list {
+      padding-left: 1.25rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    @media (max-width: 600px) {
+      .resume-sheet {
+        padding: 1.45rem;
+      }
+
+      .skill-line {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        background-image: none;
+        color: #111827;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .resume-sheet {
+        background: #ffffff;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        color: #111827;
+      }
+
+      .sheet-header {
+        border-bottom-color: #d1d5db;
+      }
+
+      .resume-section h2,
+      .contact-row a {
+        color: #4c1d95;
+      }
+
+      .muted,
+      .contact-row,
+      .cert-list {
+        color: #374151;
+      }
+
+      .resume-section h2 {
+        border-bottom-color: #e5e7eb;
+      }
+
+      .project-entry h3,
+      .skill-line strong {
+        color: #111827;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+      <a href="assets/Sakshi_SD_Resume.pdf" download="Sakshi_SD_Resume.pdf" class="btn">Download PDF</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="resume-sheet">
+    <header class="sheet-header">
+      <h1>SAKSHI SD</h1>
+      <div class="contact-row">
+        <span>+91 7676073521</span>
+        <span>&loz;</span>
+        <span>Karnataka, India</span>
+      </div>
+      <div class="contact-row">
+        <a href="mailto:sakshidinesh07@gmail.com">sakshidinesh07@gmail.com</a>
+        <span>&loz;</span>
+        <a href="https://www.linkedin.com/in/sakshi-sd-00325b325" target="_blank" rel="noopener noreferrer">
+          https://www.linkedin.com/in/sakshi-sd-00325b325
+        </a>
+      </div>
+    </header>
+
+    <section class="resume-section">
+      <h2>Objective</h2>
+      <p class="muted">
+        Entry-level Information Science and Engineering graduate skilled in Python, Machine Learning, Web Development
+        and Database Management, with strong problem-solving abilities and a passion for emerging technologies,
+        aiming to contribute to innovative software development and gain valuable industry experience.
+      </p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Education</h2>
+      <div class="edu-entry">
+        <div class="item-head">
+          <span>B.E in Information Science and Engineering, Jnanavikas Institute of Technology, Bidadi, Bengaluru</span>
+          <span class="muted">2023 &ndash; 2027</span>
+        </div>
+        <p class="muted">CGPA: 8.2</p>
+      </div>
+
+      <div class="edu-entry">
+        <div class="item-head">
+          <span>PUC, BGS PU College, Ramnagara</span>
+          <span class="muted">2021 &ndash; 2023</span>
+        </div>
+        <p class="muted">Percentage: 81%</p>
+      </div>
+
+      <div class="edu-entry">
+        <div class="item-head">
+          <span>SSLC, Sharath Memorial ICSE School, Ramnagara</span>
+          <span class="muted">2021</span>
+        </div>
+        <p class="muted">Percentage: 85%</p>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Skills</h2>
+      <div class="skills-table">
+        <div class="skill-line">
+          <strong>Programming</strong>
+          <span class="muted">Python, C, C++, Java, Assembly Language, JavaScript</span>
+        </div>
+        <div class="skill-line">
+          <strong>Tools</strong>
+          <span class="muted">Visual Studio Code, Data Visualization</span>
+        </div>
+        <div class="skill-line">
+          <strong>Domains</strong>
+          <span class="muted">MongoDB, MySQL, MERN</span>
+        </div>
+        <div class="skill-line">
+          <strong>Soft Skills</strong>
+          <span class="muted">Problem-Solving, Communication, Teamwork, Adaptability, Time Management</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Projects</h2>
+      <div class="project-entry">
+        <h3>STUDENT REGISTRATION WEBSITE.</h3>
+        <span class="muted">
+          Developed a Student Registration Website using HTML, CSS, and MySQL for efficient student data management.
+          Designed a user-friendly interface for student registration and information entry. Implemented database
+          connectivity to store and manage student details securely.
+        </span>
+      </div>
+      <div class="project-entry">
+        <h3>AI BASED PRE THREAT DETECTION FOR WOMEN SAFETY.</h3>
+        <span class="muted">
+          Developed an AI-Based Pre-Threat Detection System for Women Safety to identify potential threats and
+          improve personal security. Integrated real-time location tracking and SOS alerts.
+        </span>
+      </div>
+      <div class="project-entry">
+        <h3>TESTIFYX [MERN].</h3>
+        <span class="muted">
+          Developed TestifyX, a web-based application using the MERN stack (MongoDB, Express.js, React.js, and Node.js)
+          to simplify and manage online testing processes.
+        </span>
+      </div>
+      <div class="project-entry">
+        <h3>AQUA FIN EMPORIUM.</h3>
+        <span class="muted">
+          Developed Aqua Fin Emporium, a web-based aquarium management and e-commerce platform using the MERN stack.
+          Implemented features for browsing and managing aquarium products, including fish, tanks, etc.
+        </span>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Languages</h2>
+      <p class="muted"><strong>ENGLISH [Fluent]</strong> &mdash; Read, Write, Speak</p>
+      <p class="muted"><strong>KANNADA [Native]</strong> &mdash; Read, Write, Speak</p>
+      <p class="muted"><strong>HINDI [Intermediate]</strong> &mdash; Read, Speak</p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Certifications</h2>
+      <ul class="cert-list">
+        <li>Career Development Workshop (Skill Intern)</li>
+        <li>Computer Science Project Expo (College)</li>
+        <li>SQL for Data Science</li>
+      </ul>
+    </section>
+  </main>
+</body>
+
+</html>
